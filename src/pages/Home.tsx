@@ -17,7 +17,7 @@ export default function Home() {
       <section className="uf-hero">
         <div className="uf-shell uf-hero-grid">
           <div className="uf-hero-copy">
-            <p className="uf-eyebrow uf-hero-eyebrow"><span className="uf-eyebrow-line" /> Legal document production &amp;&nbsp;litigation&nbsp;support</p>
+            <p className="uf-eyebrow uf-hero-eyebrow">Legal document production &amp;&nbsp;litigation&nbsp;support</p>
             <h1>Extract.<br/>Organize.<br/><em>Deliver.</em></h1>
             <p className="uf-lede">We unbundle the complexity of legal documents—turning client-provided materials into organized, navigable files without changing their substance.</p>
             <div className="uf-button-row">
