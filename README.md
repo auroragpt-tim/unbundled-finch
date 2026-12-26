@@ -51,7 +51,7 @@ Unbundled Finch provides client-directed technical document production, **not** 
 
 A secure authenticated document-transfer system would require a threat model, private storage, server-side authorization, encryption, malware/file-type checks, audit logs, retention rules, independent privacy/security review and explicit client instructions. Public Formspree forms are not a substitute.
 
-## Merchant recovery development preview
+## Merchant recovery overview
 
 The `/recovery` route introduces a proposed merchant chargeback recovery service.
 The homepage, navigation, pricing and contact pages link to it; existing document
@@ -70,7 +70,7 @@ production and Finch Technologies routes and assets remain in place.
 Preview locally (Node.js 24 recommended):
 
 ```powershell
-git clone --branch develop/merchant-recovery-preview --single-branch https://github.com/auroragpt-tim/unbundled-finch.git UnbundledFinch-Preview
+git clone --branch main --single-branch https://github.com/auroragpt-tim/unbundled-finch.git UnbundledFinch-Preview
 cd UnbundledFinch-Preview
 npm ci
 npm run build
@@ -78,7 +78,7 @@ npm run preview -- --host 127.0.0.1
 ```
 
 Open the localhost address printed in the terminal, then visit `/recovery`.
-No live deploy or merge is authorized by this preview. Before launch, confirm
+The public page accepts introductions only. Before accepting cases, confirm
 the legal entity, pricing, eligibility, processor permission, the merchant
 agreement and privacy/data-handling process. Existing website Terms (including
 their governing-law language) also need owner/legal review before launch.

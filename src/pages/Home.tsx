@@ -19,7 +19,7 @@ export default function Home() {
           <div className="uf-hero-copy">
             <p className="uf-eyebrow uf-hero-eyebrow">Merchant chargeback recovery / In development</p>
             <h1>Recover what<br/>you can.<br/><em>Keep moving.</em></h1>
-            <p className="uf-lede">A planned chargeback recovery service for online merchants. We aim to make legitimate dispute review clearer, less time-consuming, and aligned with your recovery.</p>
+            <p className="uf-lede">We’re developing a service to help online merchants review chargebacks, spot gaps in order records, and organize evidence. You decide whether to respond and submit it through your payment processor.</p>
             <div className="uf-button-row">
               <Link href="/recovery" className="uf-button uf-button-dark">Explore chargeback recovery <span aria-hidden="true">→</span></Link>
               <Link href="/services" className="uf-button">Document production <span aria-hidden="true">→</span></Link>
