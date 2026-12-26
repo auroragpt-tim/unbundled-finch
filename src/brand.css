@@ -287,3 +287,28 @@ body { background:#faf8f2; color:#111111; }
  .uf-intake-actions .uf-button{padding:14px 11px;gap:9px;letter-spacing:.05em;}
  .uf-intake-action-note{max-width:135px;}
 }
+
+/* Merchant recovery uses the established editorial identity. */
+.uf-site .uf-recovery-note{font-size:13px;line-height:1.7;color:#514e49;max-width:650px;margin:20px 0 0;}
+.uf-site .uf-recovery-note a{text-decoration:underline;text-underline-offset:3px;}
+.uf-recovery-actions{margin-top:30px;}
+.uf-recovery-home .uf-section-heading{margin-bottom:0;}
+.uf-recovery-home .uf-text-link{margin-top:14px;}
+.uf-recovery-contact{padding:24px 0;border-bottom:1px solid #b9b4ad;background:#f1ede6;}
+.uf-recovery-contact p{margin:0;font-size:14px;line-height:1.8;}
+.uf-recovery-contact .uf-text-link{margin:0 4px;}
+.uf-recovery-faq details{border-bottom:1px solid #b9b4ad;padding:18px 0;}
+.uf-recovery-faq details:first-child{border-top:1px solid #b9b4ad;}
+.uf-recovery-faq summary{cursor:pointer;font-size:17px;line-height:1.5;font-weight:600;}
+.uf-recovery-faq p{font-size:15px;line-height:1.8;color:#514e49;margin:14px 0 0;}
+.uf-recovery #recovery-process,.uf-recovery #recovery-interest{scroll-margin-top:24px;}
+@media (min-width:801px) and (max-width:1020px){
+  .uf-header-inner{gap:16px;}
+  .uf-brand{width:185px;}
+  .uf-nav{gap:12px;}
+  .uf-portal-link{padding:11px 10px;gap:7px;}
+}
+@media (max-width:900px) and (min-width:801px){
+  .uf-header-inner{flex-wrap:wrap;padding:14px 0;}
+  .uf-nav{flex-wrap:wrap;}
+}

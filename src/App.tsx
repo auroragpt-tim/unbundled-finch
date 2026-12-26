@@ -7,6 +7,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 
 import Home from "./pages/Home";
 import Services from "./pages/Services";
+import Recovery from "./pages/Recovery";
 import Process from "./pages/Process";
 import Pricing from "./pages/Pricing";
 import About from "./pages/About";
@@ -33,6 +34,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/"><Layout><Home /></Layout></Route>
+      <Route path="/recovery"><Layout><Recovery /></Layout></Route>
       <Route path="/services"><Layout><Services /></Layout></Route>
       <Route path="/process"><Layout><Process /></Layout></Route>
       <Route path="/pricing"><Layout><Pricing /></Layout></Route>

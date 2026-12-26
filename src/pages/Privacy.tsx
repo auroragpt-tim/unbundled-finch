@@ -19,6 +19,10 @@ The inquiry forms submit to **Formspree**, a third-party form-processing service
 
 We use inquiry information to respond to you, discuss potential production work and communicate about your request. Sending an inquiry does not create an account, confirm acceptance of a work order, or authorize legal services.
 
+## Merchant recovery inquiries
+
+The planned chargeback recovery service does not have a public case intake form. Its introductory contact link opens your email application with a general subject line. If you choose to email us, share only your public business name, public website, and business contact details. Do not send payment card data, customer information, dispute records, credentials, order records or attachments. We use introductory messages to respond about potential services. No case is accepted through this website.
+
 ## Other site information
 
 Our hosting and other infrastructure providers may process technical information, such as IP address, browser details or request logs, as part of operating and protecting this website. We may also receive messages sent directly to our email address. Information already supplied in those messages may be handled differently from the structured public forms.
@@ -34,7 +38,7 @@ export default function Privacy() {
   return <div className="uf-site">
     <section className="uf-page-intro"><div className="uf-shell">
       <p className="uf-eyebrow">Policy / Privacy</p><h1>Privacy &amp;<br/><em>Inquiries.</em></h1>
-      <p className="uf-lede">How we handle preliminary technical service inquiries.</p>
+      <p className="uf-lede">How we handle preliminary service inquiries.</p>
     </div></section>
     <section className="uf-section"><div className="uf-shell">
       <div className="max-w-4xl prose prose-neutral prose-lg"><Streamdown>{privacyContent}</Streamdown></div>

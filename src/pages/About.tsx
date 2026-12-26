@@ -3,7 +3,7 @@ export default function About(){
   return <div className="uf-site">
     <section className="uf-page-intro"><div className="uf-shell">
       <p className="uf-eyebrow">03 / About</p><h1>Clarity, Without<br/><em>Intervention.</em></h1>
-      <p className="uf-lede">Extract. Organize. Deliver. Unbundled Finch brings together client-directed legal document production and independent research into workflow automation, information systems, and applied AI.</p>
+      <p className="uf-lede">Extract. Organize. Deliver. Unbundled Finch brings together client-directed technical document production, a planned merchant chargeback recovery service, and independent research into workflow automation, information systems, and applied AI.</p>
     </div></section>
     <section className="uf-section"><div className="uf-shell uf-about-grid">
       <div><p className="uf-eyebrow">Our philosophy</p><h2 className="uf-about-quote">“You Write It.<br/>We Preserve It.”</h2></div>
@@ -14,6 +14,7 @@ export default function About(){
     <section className="uf-section"><div className="uf-shell uf-about-grid">
       <div><p className="uf-eyebrow">How we are organized</p><h2 className="uf-subhead">Two Areas.<br/><em>A Shared Standard.</em></h2></div>
       <div className="uf-about-copy"><p><strong>Finch Services</strong> provides technical legal-document production and litigation support under client direction. The goal is accurate, functional deliverables without intervention in substantive legal content.</p>
+      <p>Our planned <Link href="/recovery" className="uf-text-link">merchant recovery service</Link> extends that approach to authorized, evidence-based payment dispute support; it is not yet accepting cases.</p>
       <p><strong>Finch Technologies</strong> is a separate research and development initiative exploring workflow design, automation, applied AI, and systems for organizing complex information. Research projects and prototypes are not presented as deployed client solutions.</p>
       <Link href="/technologies" className="uf-text-link">Meet Finch Technologies <span aria-hidden="true">↗</span></Link></div>
     </div></section>

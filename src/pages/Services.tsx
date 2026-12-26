@@ -15,6 +15,7 @@ export default function Services() {
     <section className="uf-page-intro"><div className="uf-shell">
       <p className="uf-eyebrow">01 / Services</p><h1>Legal-Document<br/><em>Production, Unbundled.</em></h1>
       <p className="uf-lede">Extract. Organize. Deliver. Select the technical assistance your project requires, guided by the source materials, specifications, and instructions you provide.</p>
+      <p className="uf-recovery-note">Looking for merchant dispute support? <Link href="/recovery" className="uf-text-link">Explore planned chargeback recovery <span aria-hidden="true">→</span></Link></p>
     </div></section>
     <section className="uf-section"><div className="uf-shell">
       <div className="uf-services-grid">{services.map(s=><article className="uf-service-card" key={s.n}>

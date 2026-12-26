@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "wouter";
 
 const navItems = [
+  { href: "/recovery", label: "Recovery" },
   { href: "/services", label: "Services" },
   { href: "/technologies", label: "Technologies" },
   { href: "/projects", label: "Projects" },
@@ -44,11 +45,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           <div className="uf-footer-brand">
             <img src="/assets/logo.svg" alt="Unbundled Finch" />
             <p className="uf-footer-motto">Extract. Organize. Deliver.</p>
-            <p>Document production, applied research, and workflow technology.</p>
+            <p>Planned merchant recovery, document production, and workflow technology.</p>
           </div>
           <div>
             <span className="uf-eyebrow">Explore</span>
-            <Link href="/services">Services</Link>
+            <Link href="/recovery">Chargeback recovery</Link>
+            <Link href="/services">Document production</Link>
             <Link href="/technologies">Finch Technologies</Link>
             <Link href="/projects">Projects &amp; research</Link>
             <Link href="/process">Our process</Link>
@@ -67,7 +69,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         </div>
         <div className="uf-shell uf-footer-bottom">
           <span>© {new Date().getFullYear()} Unbundled Finch</span>
-          <span>Technical services only. No legal advice or representation.</span>
+          <span>Technical support. No legal advice or representation.</span>
         </div>
       </footer>
     </div>

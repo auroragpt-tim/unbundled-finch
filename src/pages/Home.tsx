@@ -17,14 +17,14 @@ export default function Home() {
       <section className="uf-hero">
         <div className="uf-shell uf-hero-grid">
           <div className="uf-hero-copy">
-            <p className="uf-eyebrow uf-hero-eyebrow">Legal document production &amp;&nbsp;litigation&nbsp;support</p>
-            <h1>Extract.<br/>Organize.<br/><em>Deliver.</em></h1>
-            <p className="uf-lede">We unbundle the complexity of legal documents—turning client-provided materials into organized, navigable files without changing their substance.</p>
+            <p className="uf-eyebrow uf-hero-eyebrow">Merchant chargeback recovery / In development</p>
+            <h1>Recover what<br/>you can.<br/><em>Keep moving.</em></h1>
+            <p className="uf-lede">A planned chargeback recovery service for online merchants. We aim to make legitimate dispute review clearer, less time-consuming, and aligned with your recovery.</p>
             <div className="uf-button-row">
-              <Link href="/services" className="uf-button uf-button-dark">Explore services <span aria-hidden="true">↗</span></Link>
-              <Link href="/contact" className="uf-button">Discuss a project <span aria-hidden="true">→</span></Link>
+              <Link href="/recovery" className="uf-button uf-button-dark">Explore chargeback recovery <span aria-hidden="true">→</span></Link>
+              <Link href="/services" className="uf-button">Document production <span aria-hidden="true">→</span></Link>
             </div>
-            
+            <p className="uf-recovery-note"><strong>Proposed pricing:</strong> No upfront fees. No recovery, no fee. Service not yet accepting cases.</p>
           </div>
           <div className="uf-hero-art" aria-hidden="true">
             <div className="uf-art-index">UF / 01 <span>CLARITY THROUGH STRUCTURE</span></div>
@@ -35,6 +35,12 @@ export default function Home() {
             <div className="uf-art-line"><span /></div>
             <div className="uf-art-note">EXTRACT. ORGANIZE. DELIVER.<br/>PRESERVE THE CONTENT.</div>
           </div>
+        </div>
+      </section>
+      <section className="uf-section uf-section-line uf-recovery-home">
+        <div className="uf-shell uf-section-heading">
+          <div><p className="uf-eyebrow">For e-commerce merchants</p><h2>No upfront fees.<br/><em>No recovery, no fee.</em></h2></div>
+          <p>Under our proposed model, a recovery service fee would be a share of funds actually recovered on eligible cases. No guaranteed outcomes. Exact terms and eligibility will be agreed before work begins. <Link href="/recovery" className="uf-text-link">How recovery would work <span aria-hidden="true">→</span></Link></p>
         </div>
       </section>
       <section className="uf-values uf-section-line">
@@ -49,7 +55,7 @@ export default function Home() {
       <section className="uf-section">
         <div className="uf-shell">
           <div className="uf-section-heading">
-            <div><p className="uf-eyebrow">What we do</p><h2>Structure That<br/><em>Serves The Reader.</em></h2></div>
+            <div><p className="uf-eyebrow">Document production</p><h2>Structure That<br/><em>Serves The Reader.</em></h2></div>
             <p>Technical production for briefs, records, exhibits, and other client-provided legal materials. We work to your instructions—not independently on legal substance.</p>
           </div>
           <div className="uf-service-list">
@@ -66,8 +72,8 @@ export default function Home() {
       <section className="uf-section uf-section-line">
         <div className="uf-shell">
           <div className="uf-section-heading">
-            <div><p className="uf-eyebrow">Two disciplines / One purpose</p><h2>Production Expertise.<br/><em>Engineering Perspective.</em></h2></div>
-            <p>Unbundled Finch brings together specialized document-production services and an independent research initiative focused on better ways to structure, process, and use information.</p>
+            <div><p className="uf-eyebrow">Finch services / Research & development</p><h2>Production Expertise.<br/><em>Engineering Perspective.</em></h2></div>
+            <p>Alongside our planned merchant recovery service, we continue to focus on specialized document production and independent research into better ways to structure, process, and use information.</p>
           </div>
           <div className="uf-services-grid">
             <article className="uf-service-card">
@@ -97,8 +103,8 @@ export default function Home() {
       </section>
       <section className="uf-final-cta">
         <div className="uf-shell uf-cta-inner">
-          <div><p className="uf-eyebrow">Start a conversation</p><h2>Complex Material.<br/>Clearer Presentation.</h2></div>
-          <Link href="/contact" className="uf-button uf-button-dark">Discuss your project <span aria-hidden="true">↗</span></Link>
+          <div><p className="uf-eyebrow">Start a conversation</p><h2>Better evidence.<br/>Clearer decisions.</h2></div>
+          <Link href="/recovery" className="uf-button uf-button-dark">Learn about recovery <span aria-hidden="true">→</span></Link>
         </div>
       </section>
     </div>
