@@ -82,3 +82,40 @@ No live deploy or merge is authorized by this preview. Before launch, confirm
 the legal entity, pricing, eligibility, processor permission, the merchant
 agreement and privacy/data-handling process. Existing website Terms (including
 their governing-law language) also need owner/legal review before launch.
+
+## Local color studio (development branch only)
+
+Use Node.js and npm, then run:
+
+```powershell
+npm ci
+npm run theme:preview
+```
+
+Open **http://127.0.0.1:5173/**. Choose any of five palettes in the Color
+studio toolbar, or select **Compare original**. The recommended hybrid is
+the default; switching palettes preserves the current route and form state.
+Reloading starts a fresh hybrid preview. Stop the server with Ctrl+C.
+The separate standalone judicial survey explorer retains its original design.
+
+The studio runs only in Vite's explicit `theme-preview` development mode,
+on loopback. Normal `npm run dev`, production builds, and `npm run preview`
+retain the original appearance and do not include the studio. No production
+theme is selected by this experiment. No payment or merchant-data features
+are added. Do not use real customer data when testing.
+
+### Preview validation
+
+- Chromium: all 12 primary routes, the original and five new palettes at
+  320, 390, 768, 1024 and 1440 CSS pixels (360 layout checks; no horizontal
+  page overflow). Keyboard palette selection, original reset, mobile
+  navigation, recovery FAQ and email-link target checked without submission.
+- Automated axe-core WCAG 2/2.1 A/AA checks across the 12 routes and additional
+  390px homepage/recovery checks. Dark-panel links and Electric legal-page
+  link contrast issues corrected and affected checks passed. Palette-role
+  contrast checks use 4.5:1 for regular text and 3:1 for controls.
+- Production Vite build passed; its emitted CSS/JS contains no studio UI
+  or palette styles. Existing unrelated TypeScript errors in Map, chart
+  and resizable components remain; the existing large-bundle warning remains.
+- Automated accessibility checks are not a comprehensive accessibility
+  certification. No real payment, form submission, or deployment was tested.

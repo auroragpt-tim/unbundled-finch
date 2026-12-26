@@ -1,0 +1,184 @@
+/* Local design studio. Imported only by the explicit loopback preview mode.
+   Brand assets, typography and the original stylesheet stay unchanged. */
+.uf-preview-bar {
+  background: #182824;
+  color: #fff;
+  font: 14px/1.4 Arial, Helvetica, sans-serif;
+  border-bottom: 1px solid #63756d;
+}
+.uf-preview-inner {
+  width: min(100% - 36px, 1450px);
+  margin: auto;
+  padding: 15px 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 25px;
+}
+.uf-preview-title { display: grid; gap: 3px; }
+.uf-preview-title strong { font-size: 16px; }
+.uf-preview-title span, .uf-preview-description { color: #d3e0d8; font-size: 12px; }
+.uf-preview-control { display: grid; gap: 4px; min-width: 0; flex: 1 1 260px; max-width: 420px; }
+.uf-preview-control label { font-size: 12px; font-weight: 600; }
+.uf-preview-control select {
+  appearance: auto; width: 100%; min-width: 0; min-height: 44px;
+  border: 1px solid #b4c5ba; background: #f6f5ed; color: #172923;
+  font: inherit; padding: 8px 10px; border-radius: 5px;
+}
+.uf-preview-samples { display: grid; gap: 6px; flex: 1 1 195px; }
+.uf-preview-swatches { display: flex; gap: 5px; }
+.uf-preview-swatches span { width: 28px; height: 23px; border: 1px solid #83938b; border-radius: 3px; }
+.uf-preview-reset {
+  min-height: 44px; padding: 9px 13px; border: 1px solid #b4c5ba;
+  border-radius: 5px; color: white; background: transparent; cursor: pointer;
+  font: inherit; white-space: nowrap;
+}
+.uf-preview-reset:hover { background: #344a40; }
+.uf-preview-bar :focus-visible { outline: 3px solid #d4ed75; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .uf-preview-inner { gap: 12px; }
+  .uf-preview-title, .uf-preview-control { flex-basis: 100%; max-width: none; }
+  .uf-preview-samples { flex-basis: 150px; }
+  .uf-preview-reset { white-space: normal; }
+}
+
+/* Palette roles: dark canvas; light canvas and tinted surfaces; readable text;
+   a dark accent for light-background text; a vivid highlight on dark panels.
+   The decorative swatches are not necessarily suitable as text colors. */
+html[data-uf-palette="hybrid"] {
+  --uf-paper: #f6f5ed; --uf-tint: #e5eddd; --uf-ink: #172923;
+  --uf-muted: #43574d; --uf-accent: #216a54; --uf-line: #a6b8aa;
+  --uf-control: #64796d; --uf-dark: #163d35; --uf-on-dark: #f6f5ed;
+  --uf-dark-muted: #d2e4d9; --uf-highlight: #d4ed75; --uf-cta: #216a54;
+  --uf-on-cta: #fff; --uf-hover: #163d35; --uf-on-hover: #fff;
+}
+html[data-uf-palette="botanical"] {
+  --uf-paper: #f5f3eb; --uf-tint: #e2ead8; --uf-ink: #172724;
+  --uf-muted: #44584f; --uf-accent: #276856; --uf-line: #a6b5a0;
+  --uf-control: #667b6d; --uf-dark: #193d35; --uf-on-dark: #f5f3eb;
+  --uf-dark-muted: #cfe1d6; --uf-highlight: #c5d8b6; --uf-cta: #276856;
+  --uf-on-cta: #fff; --uf-hover: #193d35; --uf-on-hover: #fff;
+}
+html[data-uf-palette="atlantic"] {
+  --uf-paper: #f2f5f6; --uf-tint: #dcebed; --uf-ink: #19232d;
+  --uf-muted: #405660; --uf-accent: #176576; --uf-line: #a2bac0;
+  --uf-control: #617b86; --uf-dark: #142d42; --uf-on-dark: #f2f5f6;
+  --uf-dark-muted: #c9dee3; --uf-highlight: #8acac5; --uf-cta: #176576;
+  --uf-on-cta: #fff; --uf-hover: #142d42; --uf-on-hover: #fff;
+}
+html[data-uf-palette="desert"] {
+  --uf-paper: #f8f1e6; --uf-tint: #f0dfcc; --uf-ink: #242724;
+  --uf-muted: #544e45; --uf-accent: #8e472c; --uf-line: #c2ac96;
+  --uf-control: #846f60; --uf-dark: #293e43; --uf-on-dark: #f8f1e6;
+  --uf-dark-muted: #e5dcd0; --uf-highlight: #e5b88b; --uf-cta: #8e472c;
+  --uf-on-cta: #fff; --uf-hover: #293e43; --uf-on-hover: #fff;
+}
+html[data-uf-palette="electric"] {
+  --uf-paper: #f3f4ee; --uf-tint: #e3eadc; --uf-ink: #111916;
+  --uf-muted: #43564d; --uf-accent: #405f29; --uf-line: #adbcac;
+  --uf-control: #68796c; --uf-dark: #202b29; --uf-on-dark: #f3f4ee;
+  --uf-dark-muted: #d4dfd6; --uf-highlight: #c9e66b; --uf-cta: #c9e66b;
+  --uf-on-cta: #111916; --uf-hover: #202b29; --uf-on-hover: #fff;
+}
+
+html[data-uf-palette] {
+  --background: var(--uf-paper); --foreground: var(--uf-ink);
+  --card: var(--uf-paper); --card-foreground: var(--uf-ink);
+  --popover: var(--uf-paper); --popover-foreground: var(--uf-ink);
+  --primary: var(--uf-accent); --primary-foreground: #fff;
+  --secondary: var(--uf-tint); --secondary-foreground: var(--uf-ink);
+  --muted: var(--uf-tint); --muted-foreground: var(--uf-muted);
+  --accent: var(--uf-tint); --accent-foreground: var(--uf-ink);
+  --border: var(--uf-line); --input: var(--uf-control); --ring: var(--uf-accent);
+  --sidebar: var(--uf-paper); --sidebar-foreground: var(--uf-ink);
+}
+html[data-uf-palette] body,
+html[data-uf-palette] .uf-public,
+html[data-uf-palette] .uf-header {
+  background: var(--uf-paper); color: var(--uf-ink);
+}
+html[data-uf-palette] :is(.uf-header, .uf-footer, .uf-footer-bottom, .uf-hero,
+.uf-hero-art, .uf-section-line, .uf-value, .uf-service-list, .uf-service-row,
+.uf-page-intro, .uf-services-grid, .uf-service-card, .uf-process-steps,
+.uf-process-step, .uf-registration-confirmation, .uf-intake-steps,
+.uf-intake-consents, .uf-intake-review, .uf-intake-review > div,
+.uf-intake-actions, .uf-intake-aside, .uf-recovery-contact,
+.uf-recovery-faq details, .uf-nav-link) { border-color: var(--uf-line); }
+
+html[data-uf-palette] :is(.uf-footer, .uf-page-intro, .uf-recovery-contact,
+.uf-service-row:hover, .uf-intake-option:hover, .uf-intake-option.is-selected,
+.uf-intake-hint, .uf-intake-safety-note) { background: var(--uf-tint); }
+
+html[data-uf-palette] :is(.uf-footer-brand p, .uf-footer-bottom, .uf-lede,
+.uf-hero-small, .uf-value p, .uf-section-heading > p, .uf-service-num,
+.uf-service-detail, .uf-service-card p, .uf-process-step p, .uf-about-copy p,
+.uf-small-note, .uf-contact-aside > p:not(.uf-eyebrow),
+.uf-registration-confirmation p, .uf-intake-steps li, .uf-intake-intro,
+.uf-intake-option-index, .uf-intake-option small, .uf-intake-hint small,
+.uf-intake-field-help, .uf-intake-review dt, .uf-intake-safety-note,
+.uf-intake-action-note, .uf-intake-aside > p:not(.uf-eyebrow),
+.uf-intake-confirmation p:not(.uf-eyebrow), .uf-recovery-faq p,
+.uf-site .uf-recovery-note) { color: var(--uf-muted); }
+
+html[data-uf-palette] :is(.uf-eyebrow, .uf-site em, .uf-step-number,
+.uf-intake-topline, .uf-footer-brand .uf-footer-motto) { color: var(--uf-accent); }
+html[data-uf-palette] :is(.uf-eyebrow-line, .uf-aside-rule) { background: var(--uf-accent); }
+html[data-uf-palette] :is(.uf-text-link, .uf-section-link a,
+.uf-nav-active, .uf-form .uf-small-note a, .uf-intake-consents a) {
+  color: var(--uf-accent); border-color: var(--uf-accent);
+}
+html[data-uf-palette] :is(.uf-button, .uf-portal-link, .uf-menu-toggle) {
+  color: var(--uf-accent); border-color: var(--uf-accent);
+}
+html[data-uf-palette] .uf-button-dark {
+  background: var(--uf-cta); color: var(--uf-on-cta); border-color: var(--uf-accent);
+}
+html[data-uf-palette] :is(.uf-button:hover, .uf-portal-link:hover, .uf-menu-toggle:hover) {
+  background: var(--uf-hover); color: var(--uf-on-hover); opacity: 1;
+}
+html[data-uf-palette] :is(.uf-nav-link:hover, .uf-text-link:hover, .uf-section-link a:hover) {
+  opacity: 1; text-decoration: underline; text-underline-offset: 4px;
+}
+
+html[data-uf-palette] :is(.uf-statement, .uf-hero-art) {
+  background: var(--uf-dark); color: var(--uf-on-dark);
+}
+html[data-uf-palette] :is(.uf-statement .uf-eyebrow, .uf-statement em) { color: var(--uf-highlight); }
+html[data-uf-palette] .uf-statement p:not(.uf-eyebrow) { color: var(--uf-dark-muted); }
+html[data-uf-palette] .uf-statement .uf-text-link { color: var(--uf-on-dark); border-color: var(--uf-highlight); }
+html[data-uf-palette] .uf-art-center img { filter: brightness(0) invert(1); }
+html[data-uf-palette] .uf-art-index span { opacity: 1; color: var(--uf-dark-muted); }
+html[data-uf-palette] :is(.uf-art-line, .uf-art-line span) { background: var(--uf-highlight); }
+html[data-uf-palette] .uf-art-note { color: var(--uf-dark-muted); }
+
+/* Keep input affordances and semantic error colors readable. */
+html[data-uf-palette] :is(.uf-form input, .uf-form textarea, .uf-form select,
+.uf-intake-fields input, .uf-intake-fields select, .uf-intake-fields textarea,
+.uf-intake-option) { background: var(--uf-paper); color: var(--uf-ink); border-color: var(--uf-control); }
+html[data-uf-palette] :is(.uf-form input, .uf-form textarea, .uf-intake-fields input, .uf-intake-fields textarea)::placeholder {
+  color: var(--uf-muted); opacity: 1;
+}
+html[data-uf-palette] :is(.uf-intake-option:hover, .uf-intake-option.is-selected) { background: var(--uf-tint); }
+html[data-uf-palette] :is(.uf-register-consent input, .uf-intake-option input, .uf-intake-consents input) { accent-color: var(--uf-accent); }
+html[data-uf-palette] :is(.uf-intake-steps .is-active, .uf-intake-option.is-selected,
+.uf-intake-topline, .uf-intake-hint, .uf-intake-safety-note, .uf-intake-confirmation) {
+  border-color: var(--uf-accent); color: var(--uf-ink);
+}
+html[data-uf-palette] .uf-intake-option.is-selected { box-shadow: inset 0 0 0 1px var(--uf-accent); }
+html[data-uf-palette] .uf-intake-steps .is-complete { color: var(--uf-accent); }
+html[data-uf-palette] .uf-public :is(a, button, input, textarea, select, summary):focus-visible,
+html[data-uf-palette] .uf-intake-option:focus-within {
+  outline: 3px solid var(--uf-accent); outline-offset: 3px;
+}
+html[data-uf-palette] .uf-statement :focus-visible { outline-color: var(--uf-highlight); }
+
+/* Dark-panel links need higher specificity than the shared light-link rule. */
+html[data-uf-palette] .uf-statement a.uf-text-link {
+  color: var(--uf-on-dark); border-color: var(--uf-highlight);
+}
+/* Botanical is the quieter, light-sage alternative to the dark hybrid hero. */
+html[data-uf-palette="botanical"] .uf-hero-art { background: #c5d8b6; color: var(--uf-ink); }
+html[data-uf-palette="botanical"] .uf-art-center img { filter: none; }
+html[data-uf-palette="botanical"] :is(.uf-art-index span, .uf-art-note) { color: var(--uf-muted); }
+html[data-uf-palette="botanical"] :is(.uf-art-line, .uf-art-line span) { background: var(--uf-accent); }
+html[data-uf-palette] .uf-statement a:focus-visible { outline-color: var(--uf-highlight); }
